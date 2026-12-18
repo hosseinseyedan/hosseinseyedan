@@ -1,16 +1,27 @@
-## Hi there 👋
+# SeyedHossein Seyedan
 
-<!--
-**hosseinseyedan/hosseinseyedan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc in Environmental Engineering |
+Sharif University of Technology
 
-Here are some ideas to get you started:
+I am interested in understanding how terrestrial
+ecosystems respond to climate extremes and
+environmental disturbances through data-driven
+and process-based approaches.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research Interests
+
+- Ecohydrology
+- Wildfire, drought, and compound climate extremes
+- Ecosystem resilience and disturbance ecology
+- Land–atmosphere interactions
+- Scientific computing and interpretable machine learning
+
+## Programming & Research Tools
+
+- Python
+- Julia (currently learning)
+- Geospatial analysis and remote sensing
+
+## Academic Profiles
+
+[Google Scholar](https://scholar.google.com/citations?user=0Mt2B1wAAAAJ&hl=en) | [LinkedIn](https://www.linkedin.com/in/hosseinseyedan/)
